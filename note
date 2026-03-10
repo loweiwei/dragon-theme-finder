@@ -1,0 +1,30 @@
+dragon_theme_finder/
+├─ app/
+│  ├─ __init__.py
+│  ├─ config.py
+│  ├─ database.py
+│  ├─ models.py
+│  ├─ schemas.py
+│  ├─ crud.py
+│  ├─ utils.py
+│  └─ main.py
+│
+├─ data/
+│  └─ themes.db
+│
+├─ images/
+│  ├─ theme_cards/
+│  └─ dragon_previews/
+│
+├─ scripts/
+│  ├─ init_db.py
+│  ├─ seed_data.py
+│  └─ import_themes.py
+│
+├─ static/
+├─ templates/
+├─ tests/
+├─ .env
+├─ requirements.txt
+├─ README.md
+└─ run.py
