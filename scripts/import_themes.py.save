@@ -1,0 +1,958 @@
+# cmmpt/
+    # classic/
+        # Highlighter
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Highlighter",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "Unknown",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Pitch", "material": "N/S"},
+                {"slot": 2, "color": "Pitch", "material": "N/S"},
+                {"slot": 3, "color": "N/S", "material": "Neon"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/highlighter.png",
+                    "title": "Highlighter Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/highlighter_1.png",
+                    "title": "Highlighter on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Oreo
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Oreo",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "Unknown",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Pitch", "material": "N/S"},
+                {"slot": 2, "color": "White", "material": "N/S"},
+                {"slot": 3, "color": "Pitch", "material": "N/S"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Oreo.png",
+                    "title": "Oreo Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Oreo_1.png",
+                    "title": "Oreo on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # VaporWave
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "VaporWave",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "GhostBrimstone",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Depth", "material": "Neon"},
+                {"slot": 2, "color": "Purple", "material": "Neon"},
+                {"slot": 3, "color": "Drip", "material": "Neon"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/VaporWave.png",
+                    "title": "VaporWave Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/VaporWave_1.png",
+                    "title": "VaporWave on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Gargoyle
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Gargoyle",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "Delta177332",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Coal", "material": "Slate"},
+                {"slot": 2, "color": "Coal", "material": "Slate"},
+                {"slot": 3, "color": "Coal", "material": "Slate"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Gargoyle.png",
+                    "title": "Gargoyle Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Gargoyle_1.png",
+                    "title": "Gargoyle on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Cracked Lava
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Cracked Lava",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "Unknown",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Any Black/NS", "material": "CL"},
+                {"slot": 2, "color": "Any Black/NS", "material": "CL"},
+                {"slot": 3, "color": "Any Black/NS", "material": "CL"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Cracked Lava.png",
+                    "title": "Cracked Lava Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Cracked Lava_1.png",
+                    "title": "Cracked Lava on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Cracked Lava(Leg c)
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Cracked Lava(Leg c)",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "Unknown",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Any Black/Leg c", "material": "CL"},
+                {"slot": 2, "color": "Any Black/Leg c", "material": "CL"},
+                {"slot": 3, "color": "Any Black/Leg c", "material": "CL"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Cracked Lava(Leg c).png",
+                    "title": "Cracked Lava(Leg c) Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Cracked Lava(Leg c)_1.png",
+                    "title": "Cracked Lava(Leg c) on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Reverse Highlighter
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Reverse Highlighter",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "Unknown",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "White", "material": "N/S"},
+                {"slot": 2, "color": "White", "material": "N/S"},
+                {"slot": 3, "color": "N/S", "material": "Neon"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Reverse Highlighter.png",
+                    "title": "Reverse Highlighter Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Reverse Highlighter_1.png",
+                    "title": "Reverse Highlighter on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Reverse Oreo
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Reverse Oreo",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "Unknown",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "White", "material": "N/S"},
+                {"slot": 2, "color": "Pitch", "material": "N/S"},
+                {"slot": 3, "color": "White", "material": "N/S"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Reverse Oreo.png",
+                    "title": "Reverse Oreo Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Reverse Oreo_1.png",
+                    "title": "Reverse Oreo on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Phantom
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Phantom",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "Unknown",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Pitch", "material": "FF"},
+                {"slot": 2, "color": "Pitch", "material": "FF"},
+                {"slot": 3, "color": "Pitch", "material": "FF"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Phantom.png",
+                    "title": "Phantom Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Phantom_1.png",
+                    "title": "Phantom on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Ghost
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Ghost",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "Unknown",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "White", "material": "FF"},
+                {"slot": 2, "color": "White", "material": "FF"},
+                {"slot": 3, "color": "White", "material": "FF"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Ghost.png",
+                    "title": "Ghost Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Ghost_1.png",
+                    "title": "Ghost on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Topiaries/Hedge/Grassman
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Topiaries/Hedge/Grassman",
+            "abbreviation": None,
+            "element": "Grass",
+            "creator": "Delta177332, Taliven, RyeBread",
+            "notes": "Theme made first in 2020, called Topiaries. Unknowingly made Hedge. Originally known as Grassman, changed due to creator's request.",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Grass", "material": "Grass"},
+                {"slot": 2, "color": "Grass", "material": "Grass"},
+                {"slot": 3, "color": "Grass", "material": "Grass"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Topiaries_Hedge_Grassman.png",
+                    "title": "Topiaries/Hedge/Grassman Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Topiaries_Hedge_Grassman_1.png",
+                    "title": "Topiaries/Hedge/Grassman on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Scarlet Macaw
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Scarlet Macaw",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "Unknown",
+            "notes": "Lost OG theme created in early 2020, despite Meaning comes before; the Jester preset Pot (Pepper, Blue, Gold). It is possible there is 2 Macaw versions, but unconfirmed.",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Tomato", "material": "Sand"},
+                {"slot": 2, "color": "Smoke", "material": "Sand"},
+                {"slot": 3, "color": "Marigold", "material": "Sand"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Scarlet Macaw.png",
+                    "title": "Scarlet Macaw Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Scarlet Macaw_1.png",
+                    "title": "Scarlet Macaw on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Emo
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Classic Themes",
+            "subcategory_sort_order": 1,
+            "theme_name": "Emo",
+            "abbreviation": None,
+            "element": "Death",
+            "creator": "Mazeingmaze",
+            "notes": "Mats can be changed.",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Pitch", "material": "Glass"},
+                {"slot": 2, "color": "Night", "material": "Glass"},
+                {"slot": 3, "color": "Black", "material": "Glass"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Emo.png",
+                    "title": "Emo Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Emo_1.png",
+                    "title": "Emo on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+
+    # Dragon Adventures Mascot/
+        # Rodger
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Dragon Adventures Mascot",
+            "subcategory_sort_order": 2,
+            "theme_name": "Rodger",
+            "abbreviation": None,
+            "element": "Non-Specific",
+            "creator": "Unknown",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Spruce", "material": "Glass"},
+                {"slot": 2, "color": "Creme", "material": "Glass"},
+                {"slot": 3, "color": "Petal", "material": "Glass"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Rodger.png",
+                    "title": "Rodger Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Rodger_1.png",
+                    "title": "Rodger on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+
+    # Solstice Event 2022/
+        # Sunburnt Sammy
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Solstice Event 2022",
+            "subcategory_sort_order": 3,
+            "theme_name": "Sunburnt Sammy",
+            "abbreviation": None,
+            "element": "Fire / Firework",
+            "creator": "Jeshire / Tauxik",
+            "notes": "Community adored, many people had worked on bringing Sammy to the hands of players.",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Carmine", "material": "Sand"},
+                {"slot": 2, "color": "Banana", "material": "Sand"},
+                {"slot": 3, "color": "Stone", "material": "Sand"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Sunburnt Sammy.png",
+                    "title": "Sunburnt Sammy Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Sunburnt Sammy_1.png",
+                    "title": "Sunburnt Sammy on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+
+    # Halloween Event 2023
+        # Pooki
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Halloween Event 2023",
+            "subcategory_sort_order": 4,
+            "theme_name": "Pooki",
+            "abbreviation": None,
+            "element": "Obsidian",
+            "creator": "SeasonIs",
+            "notes": "Thank you to Lotus and Speedy who assisted in breeding for Pooki! Beloved Pumpkin, Pooki!",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Sable", "material": "Ice"},
+                {"slot": 2, "color": "Pumpkin", "material": "Foil"},
+                {"slot": 3, "color": "Emerald", "material": "Glass"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Pooki.png",
+                    "title": "Pooki Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Pooki_1.png",
+                    "title": "Pooki on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+
+    # Winter Holiday Event 2023
+        # Sylvester
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Winter Holiday Event 2023",
+            "subcategory_sort_order": 5,
+            "theme_name": "Sylvester",
+            "abbreviation": None,
+            "element": "Deepwood",
+            "creator": "SeasonIs",
+            "notes": "Thank you to Lotus for assisting with colors! Sold for the Doie's Discord Holiday Fundraiser - Raised $ Cony. Beloved Secret Sylvester (Totally not a Snowman).",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Ruby", "material": "Sand/Snow"},
+                {"slot": 2, "color": "Shamrock", "material": "Ice/Snow"},
+                {"slot": 3, "color": "Pearl", "material": "Foil/Snow"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Sylvester.png",
+                    "title": "Sylvester Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Sylvester_1.png",
+                    "title": "Sylvester on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+
+    # Valentine's Event 2024
+        # Collin The Card Man
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Valentine's Event 2024",
+            "subcategory_sort_order": 6,
+            "theme_name": "Collin The Card Man",
+            "abbreviation": None,
+            "element": "Vampire",
+            "creator": "Lotus/Fall3n_starzzz",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Pearl", "material": "Foil"},
+                {"slot": 2, "color": "Abyss", "material": "Foil"},
+                {"slot": 3, "color": "Slate", "material": "Foil"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Collin The Card Man.png",
+                    "title": "Collin The Card Man Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Collin The Card Man_1.png",
+                    "title": "Collin The Card Man on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # Hearty The Heart
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Valentine's Event 2024",
+            "subcategory_sort_order": 6,
+            "theme_name": "Hearty The Heart",
+            "abbreviation": None,
+            "element": "Vampire",
+            "creator": "SeasonIs",
+            "notes": "N/A",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Abyss", "material": "Foil"},
+                {"slot": 2, "color": "Cherry", "material": "Foil"},
+                {"slot": 3, "color": "Pearl", "material": "Foil"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Hearty The Heart.png",
+                    "title": "Hearty The Heart Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Hearty The Heart_1.png",
+                    "title": "Hearty The Heart on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+
+    # Galaxy Event 2024
+        # Roborus
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Galaxy Event 2024",
+            "subcategory_sort_order": 7,
+            "theme_name": "Roborus",
+            "abbreviation": None,
+            "element": "Binary/Metal",
+            "creator": "Lotus & SeasonIs",
+            "notes": "First Galaxy event fundraiser theme!",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Gravel", "material": "Glass"},
+                {"slot": 2, "color": "Silver", "material": "Glass"},
+                {"slot": 3, "color": "Lemon", "material": "Glass"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Roborus.png",
+                    "title": "Roborus Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Roborus_1.png",
+                    "title": "Roborus on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+
+    # Halloween Event 2024
+        # Conquest - 4 Horsemen
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Halloween Event 2024",
+            "subcategory_sort_order": 8,
+            "theme_name": "Conquest - 4 Horsemen",
+            "abbreviation": None,
+            "element": "Classic (Optional)",
+            "creator": "SeasonIs - Alidam",
+            "notes": "2 of 4 Horsemen themes created for D1S5's 2024 Halloween Fundraiser!",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Mountain", "material": "FF"},
+                {"slot": 2, "color": "Lychee", "material": "N/S"},
+                {"slot": 3, "color": "Denim", "material": "Foil"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Conquest - 4 Horsemen.png",
+                    "title": "Conquest - 4 Horsemen Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Conquest - 4 Horsemen_1.png",
+                    "title": "Conquest - 4 Horsemen on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+        # War - 4 Horsemen
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Halloween Event 2024",
+            "subcategory_sort_order": 8,
+            "theme_name": "War - 4 Horsemen",
+            "abbreviation": None,
+            "element": "Vampire (Optional)",
+            "creator": "SeasonIs - Alidam",
+            "notes": "1 of 4 Horsemen themes created for DTS's 2024 Halloween Fundraiser!",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Blood", "material": "FF"},
+                {"slot": 2, "color": "Pitch", "material": "N/S"},
+                {"slot": 3, "color": "Garnet", "material": "Foil"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/War - 4 Horsemen.png",
+                    "title": "War - 4 Horsemen Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/War - 4 Horsemen_1.png",
+                    "title": "War - 4 Horsemen on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+
+    # Winter Holiday Event 2024
+        # Christmas Berry Gummy Shark
+        {
+            "main_class_code": "CPPMT",
+            "main_class_name": "Common and Popular Player Made Theme",
+            "subcategory_name": "Winter Holiday Event 2024",
+            "subcategory_sort_order": 9,
+            "theme_name": "Christmas Berry Gummy Shark",
+            "abbreviation": None,
+            "element": "Christmas",
+            "creator": "SeasonIs - Alidam",
+            "notes": "Foil & Christmas Material Pot recommended! (not breedable) D1S5's 2024 Holiday Fundraiser!",
+            "is_placeholder": 0,
+            "variants": [
+                {"slot": 1, "color": "Blackberry", "material": "N/S"},
+                {"slot": 2, "color": "Cranberry", "material": "N/S"},
+                {"slot": 3, "color": "Pearl", "material": "N/S"},
+            ],
+            "images": [
+                {
+                    "image_type": "theme_card",
+                    "image_path": "images/theme_cards/Christmas Berry Gummy Shark.png",
+                    "title": "Christmas Berry Gummy Shark Theme Card",
+                    "description": "Theme reference card",
+                    "sort_order": 1,
+                },
+                {
+                    "image_type": "dragon_preview",
+                    "image_path": "images/dragon_previews/Christmas Berry Gummy Shark_1.png",
+                    "title": "Christmas Berry Gummy Shark on Dragon",
+                    "description": "Preview on dragon body",
+                    "sort_order": 1,
+                },
+            ],
+        },
+from app.database import SessionLocal
+from app.models import MainClass, Subcategory, Theme, ThemeVariant, ThemeImage
+
+
+THEMES_TO_IMPORT = [
+    {
+        "main_class_code": "CPPMT",
+        "main_class_name": "Common and Popular Player Made Theme",
+        "subcategory_name": "Classic Themes",
+        "subcategory_sort_order": 1,
+        "theme_name": "Highlighter",
+        "abbreviation": None,
+        "element": "Non-Specific",
+        "creator": "Unknown",
+        "notes": "N/A",
+        "is_placeholder": 0,
+        "variants": [
+            {"slot": 1, "color": "Pitch", "material": "N/S"},
+            {"slot": 2, "color": "Pitch", "material": "N/S"},
+            {"slot": 3, "color": "N/S", "material": "Neon"},
+        ],
+        "images": [
+            {
+                "image_type": "theme_card",
+                "image_path": "images/theme_cards/highlighter.png",
+                "title": "Highlighter Theme Card",
+                "description": "Theme reference card",
+                "sort_order": 1,
+            },
+            {
+                "image_type": "dragon_preview",
+                "image_path": "images/dragon_previews/highlighter_1.png",
+                "title": "Highlighter on Dragon",
+                "description": "Preview on dragon body",
+                "sort_order": 1,
+            },
+        ],
+    }
+]
+
+
+def get_or_create_main_class(db, code: str, name: str) -> MainClass:
+    main_class = db.query(MainClass).filter_by(code=code).first()
+    if main_class:
+        return main_class
+
+    main_class = MainClass(code=code, name=name)
+    db.add(main_class)
+    db.flush()
+    return main_class
+
+
+def get_or_create_subcategory(
+    db,
+    main_class_id: int,
+    name: str,
+    sort_order: int = 0
+) -> Subcategory:
+    subcategory = db.query(Subcategory).filter_by(
+        main_class_id=main_class_id,
+        name=name
+    ).first()
+
+    if subcategory:
+        return subcategory
+
+    subcategory = Subcategory(
+        main_class_id=main_class_id,
+        name=name,
+        sort_order=sort_order
+    )
+    db.add(subcategory)
+    db.flush()
+    return subcategory
+
+
+def theme_exists(db, subcategory_id: int, theme_name: str) -> bool:
+    existing = db.query(Theme).filter_by(
+        subcategory_id=subcategory_id,
+        name=theme_name
+    ).first()
+    return existing is not None
+
+
+def import_one_theme(db, theme_data: dict) -> None:
+    main_class = get_or_create_main_class(
+        db,
+        code=theme_data["main_class_code"],
+        name=theme_data["main_class_name"],
+    )
+
+    subcategory = get_or_create_subcategory(
+        db,
+        main_class_id=main_class.id,
+        name=theme_data["subcategory_name"],
+        sort_order=theme_data.get("subcategory_sort_order", 0),
+    )
+
+    if theme_exists(db, subcategory_id=subcategory.id, theme_name=theme_data["theme_name"]):
+        print(f"[SKIP] Theme already exists: {theme_data['theme_name']}")
+        return
+
+    theme = Theme(
+        subcategory_id=subcategory.id,
+        name=theme_data["theme_name"],
+        abbreviation=theme_data.get("abbreviation"),
+        element=theme_data.get("element"),
+        creator=theme_data.get("creator"),
+        notes=theme_data.get("notes"),
+        is_placeholder=theme_data.get("is_placeholder", 0),
+    )
+    db.add(theme)
+    db.flush()
+
+    for variant in theme_data.get("variants", []):
+        db.add(
+            ThemeVariant(
+                theme_id=theme.id,
+                slot=variant["slot"],
+                color=variant.get("color"),
+                material=variant.get("material"),
+            )
+        )
+
+    for image in theme_data.get("images", []):
+        db.add(
+            ThemeImage(
+                theme_id=theme.id,
+                image_type=image["image_type"],
+                image_path=image["image_path"],
+                title=image.get("title"),
+                description=image.get("description"),
+                sort_order=image.get("sort_order", 0),
+            )
+        )
+
+    print(f"[OK] Imported theme: {theme.name}")
+
+
+def main():
+    db = SessionLocal()
+    try:
+        for theme_data in THEMES_TO_IMPORT:
+            import_one_theme(db, theme_data)
+
+        db.commit()
+        print("Import completed successfully.")
+
+    except Exception as e:
+        db.rollback()
+        print("Import failed:", e)
+
+    finally:
+        db.close()
+
+
+if __name__ == "__main__":
+    main()
